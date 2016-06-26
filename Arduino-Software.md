@@ -1,5 +1,8 @@
 # Button Values
 
+If you have no buttons, connect A6 with the 22k resistor to ground.
+
+
 You have set some button values in "config.h". The buttons are soldered according to this schematic:
 
 ![](https://github.com/MarcusKoe/SolderStation-ext/raw/master/Pictures/Buttons1.png)
