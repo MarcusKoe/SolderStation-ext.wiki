@@ -85,3 +85,34 @@ int configuration[11] = {
 							50		// 10 StatusLEDBrightnes - StandBy
 } ;
 ```
+
+# Set RTC time
+
+```
+void SetupRTC(){
+	//setTime(12, 7, 0, 15, 5, 2016); // Set Time in RTC
+    //RTC.set(now());
+    //delay(500);
+    setSyncProvider(RTC.get);   // get time from the RTC
+    setSyncInterval(30007);
+	if(timeStatus() != timeSet) {
+        Serial.println("Unable to sync with the RTC");
+        setTime(12, 58, 10, 22, 12, 2016); 
+    } else {
+        Serial.println("RTC has set the system time"); 
+    }
+}
+```
+
+The DS3231 RTC is a very cheap and good RTC (Real Time Clock). Much better as DS1307.
+
+For set the time, uncomment the first three lines in the function `void SetupRTC()`.
+
+```
+setTime(12, 7, 0, 15, 5, 2016); // Set Time in RTC
+RTC.set(now());
+delay(500);
+```
+
+Compile, wait a few seconds, comment the lines and recompile.
+
