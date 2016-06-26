@@ -64,7 +64,7 @@ The configuration settings are stored in the eeprom. At this time, there ist no 
 
 Example, Changing `Unit` from `Celsius` to `Fahrenheit`:
 
-Write `configuration[11] = 2;` on top of `void loop()`. Recompile and flash Arduino. After startup wait a few seconds, the new setting is beeing stored. Now you can remove the line and recompile again. The new setting default on startup.
+Write `configuration[11] = 2;` on top of `void loop()`. Recompile and flash Arduino. After startup wait a few seconds, the new setting is beeing stored. Remove the line and recompile again. The new setting is loaded on startup.
 
 
 ```
@@ -74,11 +74,11 @@ int configuration[11] = {
 							1,		// 2 Poti direction 0 or 1
 							64,		// 3 Display Brightness Normal 0 - 255
 							10,		// 4 Display Brightness StandBy 0 - 255
-							900,	// 5 Time to tempdrop
-							900,	// 6 Time from tempdrop to Buzzer
-							255,	// 7 MaxPWM 0 - 255
-							450,	// 8 Maximum Temp
-							255,	// 9 StatusLEDBrightnes - Soldering
+							900,	        // 5 Time to tempdrop
+							900,	        // 6 Time from tempdrop to Buzzer
+							255,	        // 7 MaxPWM 0 - 255
+							450,	        // 8 Maximum Temp
+							255,	        // 9 StatusLEDBrightnes - Soldering
 							50		// 10 StatusLEDBrightnes - StandBy
 } ;
 ```
