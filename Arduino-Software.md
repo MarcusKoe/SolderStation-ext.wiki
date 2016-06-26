@@ -1,4 +1,4 @@
-You have set some button values in "config.h" according to this schematic:
+You have set some button values in "config.h". The buttons are soldered according to this schematic:
 
 ![](https://github.com/MarcusKoe/SolderStation-ext/raw/master/Pictures/Buttons1.png)
 
@@ -22,4 +22,24 @@ void loop() {
 ```
 
 
-Open the serial monitor, set bautrate to `115200` and press the buttoons from top to bottom.
+Open the serial monitor, set bautrate to `115200`. Press the buttons from top to bottom:
+
+
+```
+0          <-- No button pressed
+0
+0
+845        <-- top button
+845
+0
+0
+719        <-- second button
+720
+0
+626        <-- third button
+626
+0
+554        <-- last button
+554
+0
+```
