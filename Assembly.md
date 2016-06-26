@@ -1,6 +1,6 @@
 # Explosion View
 
-`Right click` -> `View in new tab` (maybe) to enlarge
+`Right click` -> `View image` to enlarge
 
 ![](https://github.com/MarcusKoe/SolderStation-ext/raw/master/Pictures/Expl01.png)
 
