@@ -6,4 +6,5 @@
 
 # USB-Lamp
 
-Online: http://www.ikea.com/de/de/catalog/products/70291232/ or at the checkout. The name is `JANSJÖ` 3,99€
+Online: http://www.ikea.com/de/de/catalog/products/70291232/ or at the checkout.
+The name is `JANSJÖ`, price is 3,99€.
