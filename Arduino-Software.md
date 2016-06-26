@@ -1,9 +1,13 @@
 # Needed libarys
 
 http://fastled.io/
+
 https://github.com/adafruit/Adafruit-GFX-Library
+
 https://github.com/adafruit/Adafruit-ST7735-Library
+
 https://github.com/JChristensen/DS3232RTC
+
 http://www.pjrc.com/teensy/td_libs_Time.html
 
 
