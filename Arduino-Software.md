@@ -76,30 +76,34 @@ The last value cannot be null. Analog input is a little bit _floatie_. So "no bu
 
 # Configuration
 
-The configuration settings are stored in the eeprom. At this time, there ist no way to change settings without recompile the software.
+Tthere is no way to change settings without recompile the software.
 
-Example, Changing `Unit` from `Celsius` to `Fahrenheit`:
-
-Write `configuration[11] = 2;` on top of `void loop()`. Recompile and flash Arduino. After startup wait a few seconds, the new setting is beeing stored. Remove the line and recompile again. The new setting is loaded on startup.
-
+Example, Changing `Unit` from `Celsius` to `Fahrenheit`. Change the second value from 0 to 2:
 
 ```
-int configuration[11] = {
+int configuration[14] = {
 							0,		// 0 Language - 0 Deutsch, 1 English
 							0,		// 1 Unit - 0 Celsuis, 1 Kelvin, 2 Fahrenheit
 							1,		// 2 Poti direction 0 or 1
 							64,		// 3 Display Brightness Normal 0 - 255
 							10,		// 4 Display Brightness StandBy 0 - 255
-							900,	        // 5 Time to tempdrop
-							900,	        // 6 Time from tempdrop to Buzzer
-							255,	        // 7 MaxPWM 0 - 255
-							450,	        // 8 Maximum Temp
-							255,	        // 9 StatusLEDBrightnes - Soldering
-							50		// 10 StatusLEDBrightnes - StandBy
+							900,	// 5 Time to tempdrop
+							900,	// 6 Time from tempdrop to Buzzer
+							255,	// 7 MaxPWM 0 - 255
+							450,	// 8 Maximum Temp
+							255,	// 9 StatusLEDBrightnes - Soldering
+							50,		// 10 StatusLEDBrightnes - StandBy
+							250,	// 11 StandbyTemp
+							50,		// 12 Burntime, temperature increase during Burntime
+							4		// 13 Seconds Burntime
 } ;
 ```
 
 # Set RTC time
+
+There are two ways to set the time. First way is change the code and recompile the software. Second way is to use the buttons.
+
+First way:
 
 ```
 void SetupRTC(){
@@ -129,3 +133,7 @@ delay(500);
 
 Compile, wait a few seconds, comment the lines and recompile.
 
+
+Second way:
+
+Press min. 3 seconds button 4. Now you can set with button 1 to 3 the hour, minute and seconds. The new time is saved immediately.
